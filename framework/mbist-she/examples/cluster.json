@@ -1,0 +1,12 @@
+{
+ "name": "cpu_cluster0",
+ "memories": [
+  {"kind": "SRAM", "depth": 512, "width": 32, "count": 8},
+  {"kind": "RF", "depth": 64, "width": 16, "count": 4, "write_ports": 1, "read_ports": 2},
+  {"kind": "ROM", "depth": 1024, "width": 32}
+ ],
+ "excluded": 2,
+ "controllers": 2,
+ "algorithm": "March C-",
+ "repair": {"spare_rows": 1, "spare_cols": 1, "fuse": true}
+}

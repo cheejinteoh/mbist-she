@@ -1,0 +1,477 @@
+{
+ "within_regime": [
+  {
+   "family": "RF-128x16",
+   "clk": 1,
+   "sweep": "excluded-sweep",
+   "n": 523,
+   "x": "Excluded Memories",
+   "slope": -0.17073027372756805,
+   "intercept": 74.04590424381917,
+   "r2": 0.06416720873203496,
+   "area_min": 10.0984,
+   "area_max": 72.634
+  },
+  {
+   "family": "RF-128x16",
+   "clk": 1,
+   "sweep": "included-sweep",
+   "n": 75,
+   "x": "Included",
+   "slope": 8.31827940867759,
+   "intercept": -69.51544775018323,
+   "r2": 0.9866572094127319,
+   "area_min": 10.692,
+   "area_max": 608.724
+  },
+  {
+   "family": "RF-128x16",
+   "clk": 2,
+   "sweep": "excluded-sweep",
+   "n": 538,
+   "x": "Excluded Memories",
+   "slope": -0.2771858744968054,
+   "intercept": 315.3329020622738,
+   "r2": 0.09168332274218993,
+   "area_min": 214.3328,
+   "area_max": 309.793
+  },
+  {
+   "family": "RF-128x16",
+   "clk": 2,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 173.21964873284608,
+   "intercept": -410.7244169094056,
+   "r2": 0.976992298926856,
+   "area_min": 400.5904,
+   "area_max": 14017.175
+  },
+  {
+   "family": "RF-128x16",
+   "clk": 3,
+   "sweep": "excluded-sweep",
+   "n": 538,
+   "x": "Excluded Memories",
+   "slope": -0.27718574219378206,
+   "intercept": 224.11049920461147,
+   "r2": 0.09168321989909822,
+   "area_min": 123.1104,
+   "area_max": 218.571
+  },
+  {
+   "family": "RF-128x16",
+   "clk": 3,
+   "sweep": "included-sweep",
+   "n": 75,
+   "x": "Included",
+   "slope": 4.6076752350524774,
+   "intercept": 3.5796843702423473,
+   "r2": 0.6414950146650791,
+   "area_min": 11.4984,
+   "area_max": 462.788
+  },
+  {
+   "family": "SRAM-128x16",
+   "clk": 1,
+   "sweep": "excluded-sweep",
+   "n": 538,
+   "x": "Excluded Memories",
+   "slope": -0.2787483643623888,
+   "intercept": 12895.971816500478,
+   "r2": 0.09253828055138746,
+   "area_min": 12794.8413,
+   "area_max": 12893.0737
+  },
+  {
+   "family": "SRAM-128x16",
+   "clk": 1,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 11.891517813765173,
+   "intercept": 12849.085080393292,
+   "r2": 0.9997187113253796,
+   "area_min": 12901.4827,
+   "area_max": 13808.915
+  },
+  {
+   "family": "SRAM-128x16",
+   "clk": 2,
+   "sweep": "excluded-sweep",
+   "n": 538,
+   "x": "Excluded Memories",
+   "slope": -0.2775801073990951,
+   "intercept": 26076.174468477642,
+   "r2": 0.09195493242919339,
+   "area_min": 25975.1429,
+   "area_max": 26070.603
+  },
+  {
+   "family": "SRAM-128x16",
+   "clk": 2,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 189.0092925968768,
+   "intercept": 24693.05825248962,
+   "r2": 0.9682984817523804,
+   "area_min": 26182.3399,
+   "area_max": 40068.497
+  },
+  {
+   "family": "SRAM-128x16",
+   "clk": 3,
+   "sweep": "excluded-sweep",
+   "n": 538,
+   "x": "Excluded Memories",
+   "slope": -0.22431947430057628,
+   "intercept": 39846.38106198043,
+   "r2": 0.049374597701187795,
+   "area_min": 39754.7704,
+   "area_max": 39870.7312
+  },
+  {
+   "family": "SRAM-128x16",
+   "clk": 3,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 15.48692074504441,
+   "intercept": 39746.48418455228,
+   "r2": 0.9829874304853499,
+   "area_min": 39865.8361,
+   "area_max": 40960.732
+  },
+  {
+   "family": "SRAM-128x32",
+   "clk": 1,
+   "sweep": "included-sweep",
+   "n": 78,
+   "x": "Included",
+   "slope": 16.290713574224544,
+   "intercept": 13428.092943510377,
+   "r2": 0.9996798505431601,
+   "area_min": 13462.95528,
+   "area_max": 14737.50697
+  },
+  {
+   "family": "SRAM-128x32",
+   "clk": 3,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 16.37542429070928,
+   "intercept": 42439.015841998,
+   "r2": 0.999125628494278,
+   "area_min": 42481.6429,
+   "area_max": 43751.95339
+  },
+  {
+   "family": "SRAM-128x8",
+   "clk": 1,
+   "sweep": "included-sweep",
+   "n": 78,
+   "x": "Included",
+   "slope": 13.2346223128999,
+   "intercept": 12581.426130326357,
+   "r2": 0.999408130795545,
+   "area_min": 12634.90908,
+   "area_max": 13647.90637
+  },
+  {
+   "family": "SRAM-128x8",
+   "clk": 3,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 13.016944059887466,
+   "intercept": 38580.681005458755,
+   "r2": 0.9984005307691007,
+   "area_min": 38630.10822,
+   "area_max": 39638.25881
+  },
+  {
+   "family": "SRAM-512x8",
+   "clk": 1,
+   "sweep": "included-sweep",
+   "n": 78,
+   "x": "Included",
+   "slope": 7.730303507166613,
+   "intercept": 12702.70059962575,
+   "r2": 0.9986967474753223,
+   "area_min": 12735.89398,
+   "area_max": 13326.79936
+  },
+  {
+   "family": "SRAM-512x8",
+   "clk": 3,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 7.2656952678899955,
+   "intercept": 43220.90203069668,
+   "r2": 0.9927348506308028,
+   "area_min": 43238.71927,
+   "area_max": 43815.47335
+  },
+  {
+   "family": "SRAM-64x16",
+   "clk": 1,
+   "sweep": "included-sweep",
+   "n": 78,
+   "x": "Included",
+   "slope": 12.642255307375281,
+   "intercept": 12800.214754683764,
+   "r2": 0.9994226574147934,
+   "area_min": 12848.18458,
+   "area_max": 13820.75376
+  },
+  {
+   "family": "SRAM-64x16",
+   "clk": 3,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 12.598683324307267,
+   "intercept": 39214.634420898576,
+   "r2": 0.9991689617776077,
+   "area_min": 39267.09421,
+   "area_max": 40234.28639
+  },
+  {
+   "family": "SRAM-64x8",
+   "clk": 1,
+   "sweep": "included-sweep",
+   "n": 78,
+   "x": "Included",
+   "slope": 12.316806260075518,
+   "intercept": 12537.529793748663,
+   "r2": 0.9616147768841549,
+   "area_min": 12575.72948,
+   "area_max": 13570.03957
+  },
+  {
+   "family": "SRAM-64x8",
+   "clk": 3,
+   "sweep": "included-sweep",
+   "n": 77,
+   "x": "Included",
+   "slope": 12.064729482885538,
+   "intercept": 38191.066041069455,
+   "r2": 0.9560666081206874,
+   "area_min": 38226.79222,
+   "area_max": 39214.11961
+  }
+ ],
+ "regime_mean_only": {
+  "R2": 0.9906809557372593,
+  "MAPE": 49.268039141102896,
+  "Acc10": 68.20939114805662,
+  "n": 4451
+ },
+ "regime_counts": {
+  "RF-1": 598,
+  "RF-2": 615,
+  "RF-3": 613,
+  "SRAM-1": 1010,
+  "SRAM-2": 615,
+  "SRAM-3": 1000
+ },
+ "regime_stats": {
+  "RF-1": {
+   "count": 598.0,
+   "mean": 91.68,
+   "std": 99.5,
+   "min": 10.1,
+   "25%": 60.16,
+   "50%": 72.63,
+   "75%": 72.63,
+   "max": 608.72
+  },
+  "RF-2": {
+   "count": 615.0,
+   "mean": 1120.53,
+   "std": 2575.41,
+   "min": 214.33,
+   "25%": 297.65,
+   "50%": 309.79,
+   "75%": 309.79,
+   "max": 14017.18
+  },
+  "RF-3": {
+   "count": 613.0,
+   "mean": 206.2,
+   "std": 49.03,
+   "min": 11.5,
+   "25%": 199.47,
+   "50%": 218.57,
+   "75%": 218.57,
+   "max": 462.79
+  },
+  "SRAM-1": {
+   "count": 1010.0,
+   "mean": 13087.35,
+   "std": 389.41,
+   "min": 12575.73,
+   "25%": 12882.66,
+   "50%": 12890.3,
+   "75%": 13195.34,
+   "max": 14737.51
+  },
+  "SRAM-2": {
+   "count": 615.0,
+   "mean": 26882.12,
+   "std": 2650.39,
+   "min": 25975.14,
+   "25%": 26058.46,
+   "50%": 26070.6,
+   "75%": 26070.6,
+   "max": 40068.5
+  },
+  "SRAM-3": {
+   "count": 1000.0,
+   "mean": 40265.64,
+   "std": 1379.5,
+   "min": 38226.79,
+   "25%": 39800.95,
+   "50%": 39844.21,
+   "75%": 39921.26,
+   "max": 43815.47
+  }
+ },
+ "share_total_area_SRAM": 0.9877218721391259,
+ "model_family_cv": {
+  "Global linear (raw target)": {
+   "R2": 0.4150822431530199,
+   "MAPE": 2950.5799603649853,
+   "Acc10": 5.661649067625253,
+   "n": 4451,
+   "R2_log": -0.3072229051732527,
+   "Acc10_SRAM": 9.523809523809524,
+   "Acc10_RF": 0.10952902519167579
+  },
+  "Global linear (log target)": {
+   "R2": -0.8176888304455061,
+   "MAPE": 552.6478656584627,
+   "Acc10": 1.6625477420804315,
+   "n": 4451,
+   "R2_log": 0.2449402596485024,
+   "Acc10_SRAM": 2.5904761904761906,
+   "Acc10_RF": 0.32858707557502737
+  },
+  "Additive splines, no interactions (log)": {
+   "R2": 0.8306330834838968,
+   "MAPE": 31.703074060855073,
+   "Acc10": 34.66636710851494,
+   "n": 4451,
+   "R2_log": 0.9700975678105935,
+   "Acc10_SRAM": 25.63809523809524,
+   "Acc10_RF": 47.64512595837897
+  },
+  "Additive splines + regime offsets (log)": {
+   "R2": 0.9934275110350334,
+   "MAPE": 19.535356473302713,
+   "Acc10": 61.649067625252755,
+   "n": 4451,
+   "R2_log": 0.9822761243398915,
+   "Acc10_SRAM": 97.37142857142858,
+   "Acc10_RF": 10.295728368017524
+  },
+  "Regime-wise linear (raw)": {
+   "R2": 0.9999122315379393,
+   "MAPE": 9.960573747604576,
+   "Acc10": 82.49831498539653,
+   "n": 4451,
+   "R2_log": 0.993956913198451,
+   "Acc10_SRAM": 100.0,
+   "Acc10_RF": 57.33844468784228
+  },
+  "Gradient-boosted trees, interactions (log)": {
+   "R2": 0.9999596943897177,
+   "MAPE": 6.23354411527186,
+   "Acc10": 87.03662098404853,
+   "n": 4451,
+   "R2_log": 0.9965284959969182,
+   "Acc10_SRAM": 100.0,
+   "Acc10_RF": 68.40087623220154
+  }
+ },
+ "association": {
+  "No. of SRAM": {
+   "pearson": 0.38837659596009894,
+   "spearman": 0.8026812678419123,
+   "pearson_log": 0.4224578966590765,
+   "mi": 0.8418964272972191
+  },
+  "No. of RF": {
+   "pearson": -0.2677533561768459,
+   "spearman": -0.8249696419481121,
+   "pearson_log": -0.23807087884104042,
+   "mi": 0.7466737803202765
+  },
+  "Total Memories": {
+   "pearson": -0.09748319599940611,
+   "spearman": -0.08619992423374848,
+   "pearson_log": -0.11596530556506245,
+   "mi": 0.000470704454185622
+  },
+  "Excluded Memories": {
+   "pearson": -0.23707266615634717,
+   "spearman": -0.2773574776010307,
+   "pearson_log": -0.2836733579599387,
+   "mi": 0.5374706285585331
+  },
+  "No. of Clock Domains": {
+   "pearson": 0.4499757392604905,
+   "spearman": 0.3879141300180522,
+   "pearson_log": 0.17679398866817492,
+   "mi": 1.0028194272369866
+  },
+  "Size of Address": {
+   "pearson": 0.10158598044881476,
+   "spearman": -0.04898119883670688,
+   "pearson_log": 0.09819263815882609,
+   "mi": 0.2091426452947569
+  },
+  "Data Width": {
+   "pearson": -0.03113527877099827,
+   "spearman": -0.10111789477352573,
+   "pearson_log": -0.05126387103794872,
+   "mi": 0.3687530557291825
+  }
+ },
+ "H2_pairwise": {
+  "No. of RF x No. of Clock Domains": 0.05772125921896485,
+  "Size of Address x Data Width": 0.047213324623101204,
+  "Total Memories x Excluded Memories": 0.01640348621808933,
+  "No. of SRAM x No. of Clock Domains": 0.006485608918111995,
+  "No. of SRAM x No. of RF": 0.0029428567846791543,
+  "No. of RF x Total Memories": 0.0006001368593169152,
+  "Total Memories x No. of Clock Domains": 0.0004860631945051619,
+  "Excluded Memories x No. of Clock Domains": 0.0002621563021551283,
+  "No. of Clock Domains x Size of Address": 9.468510296644241e-05,
+  "No. of SRAM x Total Memories": 5.456617962361468e-05,
+  "Excluded Memories x Data Width": 3.407872889840485e-05,
+  "Total Memories x Size of Address": 2.8099243649819867e-05,
+  "Total Memories x Data Width": 2.6973175086453122e-05,
+  "No. of RF x Excluded Memories": 2.508006660936599e-05,
+  "No. of SRAM x Excluded Memories": 1.1211166821169922e-05,
+  "No. of Clock Domains x Data Width": 1.0696219192406137e-05,
+  "No. of SRAM x Data Width": 2.9180583933611446e-06,
+  "No. of SRAM x Size of Address": 1.3501691118588705e-06,
+  "Excluded Memories x Size of Address": 1.2606957579496516e-06,
+  "No. of RF x Data Width": 6.36259570571308e-11,
+  "No. of RF x Size of Address": 5.957323738428002e-11
+ },
+ "H2_total": {
+  "No. of Clock Domains": 0.017172374796442354,
+  "No. of RF": 0.011308714953235786,
+  "No. of SRAM": 0.01030147655353375,
+  "Total Memories": 0.00012651611295842857,
+  "Size of Address": 3.659150935571051e-05,
+  "Excluded Memories": 3.4522831782087874e-05,
+  "Data Width": 9.409520386586733e-06
+ }
+}

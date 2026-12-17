@@ -1,0 +1,39 @@
+{
+ "friedman_stat": 43.554744525547456,
+ "friedman_p": 1.7046531962352145e-06,
+ "n_folds": 5,
+ "wilcoxon_holm": {
+  "AdaBoost": 0.28125,
+  "GBR": 0.375,
+  "KNN": 0.28125,
+  "LR": 0.28125,
+  "LassoCV": 0.28125,
+  "LightGBM": 1.0,
+  "NN": 0.28125,
+  "PolyReg": 1.0,
+  "XGBoost": 0.28125
+ },
+ "wilcoxon_raw": {
+  "AdaBoost": 0.03125,
+  "GBR": 0.125,
+  "KNN": 0.03125,
+  "LR": 0.03125,
+  "LassoCV": 0.03125,
+  "LightGBM": 0.96875,
+  "NN": 0.03125,
+  "PolyReg": 1.0,
+  "XGBoost": 0.03125
+ },
+ "mean_rank": {
+  "AdaBoost": 9.8,
+  "GBR": 3.9,
+  "KNN": 9.2,
+  "LR": 7.0,
+  "LassoCV": 7.4,
+  "LightGBM": 2.2,
+  "NN": 6.6,
+  "PolyReg": 1.0,
+  "Proposed": 3.0,
+  "XGBoost": 4.9
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "_note": "Share of each cell function in 24 open-flow MBIST netlists (IHP SG13G2, typical corner, Yosys 0.71); used to weight per-cell corner ratios.",
+ "mix": {
+  "nand": 0.1902,
+  "oai": 0.1646,
+  "inv": 0.1517,
+  "nor": 0.1228,
+  "aoi": 0.1044,
+  "flop": 0.0922,
+  "xnor": 0.0479,
+  "or": 0.0406,
+  "xor": 0.0317,
+  "mux": 0.0257,
+  "and": 0.0178,
+  "ao": 0.0059,
+  "other": 0.0044
+ }
+}

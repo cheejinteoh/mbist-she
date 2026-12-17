@@ -1,0 +1,42 @@
+[
+ {
+  "org": "cv32a60x",
+  "n": 12,
+  "algo": 1,
+  "sr": 1,
+  "sim": 3844,
+  "formula": 3844,
+  "clean_fail": 0,
+  "fault_detected": 1
+ },
+ {
+  "org": "cv64a6_imafdcv_sv39",
+  "n": 32,
+  "algo": 1,
+  "sr": 1,
+  "sim": 10244,
+  "formula": 10244,
+  "clean_fail": 0,
+  "fault_detected": 1
+ },
+ {
+  "org": "cv64a6_imafdcv_sv39",
+  "n": 32,
+  "algo": 4,
+  "sr": 0,
+  "sim": 22532,
+  "formula": 22532,
+  "clean_fail": 0,
+  "fault_detected": 1
+ },
+ {
+  "org": "cv64a60ax",
+  "n": 144,
+  "algo": 4,
+  "sr": 1,
+  "sim": 101380,
+  "formula": 101380,
+  "clean_fail": 0,
+  "fault_detected": 1
+ }
+]

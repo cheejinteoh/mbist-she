@@ -1,0 +1,117 @@
+{
+ "lofo_SRAM-128x16": {
+  "SHE-D": 96.96476964769649,
+  "struct-D": 96.96476964769649,
+  "struct-hand": 97.18157181571816,
+  "terms": [
+   {
+    "RF": [
+     "K",
+     "K*n"
+    ],
+    "SRAM": [
+     "K",
+     "K*n*w*L",
+     "K*w*L",
+     "K*n*L"
+    ]
+   }
+  ]
+ },
+ "lofo_SRAM-128x32": {
+  "SHE-D": 100.0,
+  "struct-D": 100.0,
+  "struct-hand": 100.0,
+  "terms": [
+   {
+    "RF": [
+     "K",
+     "K*n"
+    ],
+    "SRAM": [
+     "K",
+     "x",
+     "w",
+     "n*n"
+    ]
+   }
+  ]
+ },
+ "lofo_SRAM-128x8": {
+  "SHE-D": 100.0,
+  "struct-D": 100.0,
+  "struct-hand": 100.0,
+  "terms": [
+   {
+    "RF": [
+     "K",
+     "K*n"
+    ],
+    "SRAM": [
+     "K",
+     "K*n*w*w",
+     "1",
+     "n*n*w"
+    ]
+   }
+  ]
+ },
+ "lofo_SRAM-512x8": {
+  "SHE-D": 100.0,
+  "struct-D": 100.0,
+  "struct-hand": 100.0,
+  "terms": [
+   {
+    "RF": [
+     "K",
+     "K*n"
+    ],
+    "SRAM": [
+     "K",
+     "K*n*w*w",
+     "1",
+     "n*n",
+     "K*w*L"
+    ]
+   }
+  ]
+ },
+ "lofo_SRAM-64x16": {
+  "SHE-D": 100.0,
+  "struct-D": 100.0,
+  "struct-hand": 100.0,
+  "terms": [
+   {
+    "RF": [
+     "K",
+     "K*n"
+    ],
+    "SRAM": [
+     "K",
+     "K*n*w*w",
+     "1",
+     "n*n*w"
+    ]
+   }
+  ]
+ },
+ "lofo_SRAM-64x8": {
+  "SHE-D": 88.46153846153845,
+  "struct-D": 100.0,
+  "struct-hand": 100.0,
+  "terms": [
+   {
+    "RF": [
+     "K",
+     "K*n"
+    ],
+    "SRAM": [
+     "K",
+     "K*n*w*w",
+     "x",
+     "w*L"
+    ]
+   }
+  ]
+ }
+}

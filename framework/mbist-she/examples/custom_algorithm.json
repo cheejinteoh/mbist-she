@@ -1,0 +1,6 @@
+{
+ "name": "l2_banks_marchLR",
+ "memories": [{"kind": "SRAM", "depth": 2048, "width": 64, "count": 16}],
+ "controllers": 4,
+ "algorithm": "{b(w0); d(r0,w1); u(r1,w0,r0,w1); u(r1,w0); u(r0,w1,r1,w0); u(r0)}"
+}

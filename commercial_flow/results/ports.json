@@ -1,0 +1,251 @@
+{
+ "n": 45,
+ "support": {
+  "clock": 6,
+  "address": 8,
+  "data_in": 5,
+  "data_out": 5,
+  "other": 21
+ },
+ "classifier_loocv": {
+  "accuracy": 0.8444444444444444,
+  "macroF1": 0.8330952380952381,
+  "per_class": {
+   "clock": {
+    "P": 0.8333333333333334,
+    "R": 0.8333333333333334,
+    "F1": 0.8333333333333334,
+    "n": 6
+   },
+   "address": {
+    "P": 0.875,
+    "R": 0.875,
+    "F1": 0.875,
+    "n": 8
+   },
+   "data_in": {
+    "P": 0.8,
+    "R": 0.8,
+    "F1": 0.8,
+    "n": 5
+   },
+   "data_out": {
+    "P": 0.8,
+    "R": 0.8,
+    "F1": 0.8,
+    "n": 5
+   },
+   "other": {
+    "P": 0.8571428571428571,
+    "R": 0.8571428571428571,
+    "F1": 0.8571428571428571,
+    "n": 21
+   }
+  },
+  "confusion": [
+   [
+    5,
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    7,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    4,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    4,
+    1
+   ],
+   [
+    1,
+    0,
+    1,
+    1,
+    18
+   ]
+  ],
+  "errors": [
+   {
+    "true": "other",
+    "pred": "data_out",
+    "macro_port": false
+   },
+   {
+    "true": "clock",
+    "pred": "other",
+    "macro_port": false
+   },
+   {
+    "true": "other",
+    "pred": "clock",
+    "macro_port": false
+   },
+   {
+    "true": "other",
+    "pred": "data_in",
+    "macro_port": false
+   },
+   {
+    "true": "data_in",
+    "pred": "address",
+    "macro_port": true
+   },
+   {
+    "true": "data_out",
+    "pred": "other",
+    "macro_port": true
+   },
+   {
+    "true": "address",
+    "pred": "other",
+    "macro_port": true
+   }
+  ],
+  "macro_ports": {
+   "n": 10,
+   "accuracy": 0.7
+  },
+  "non_macro_ports": {
+   "n": 35,
+   "accuracy": 0.8857142857142857
+  }
+ },
+ "name_heuristics": {
+  "accuracy": 0.8222222222222222,
+  "macroF1": 0.7987878787878788,
+  "per_class": {
+   "clock": {
+    "P": 0.8,
+    "R": 0.6666666666666666,
+    "F1": 0.7272727272727273,
+    "n": 6
+   },
+   "address": {
+    "P": 1.0,
+    "R": 0.875,
+    "F1": 0.9333333333333333,
+    "n": 8
+   },
+   "data_in": {
+    "P": 1.0,
+    "R": 0.6,
+    "F1": 0.75,
+    "n": 5
+   },
+   "data_out": {
+    "P": 1.0,
+    "R": 0.6,
+    "F1": 0.75,
+    "n": 5
+   },
+   "other": {
+    "P": 0.7407407407407407,
+    "R": 0.9523809523809523,
+    "F1": 0.8333333333333334,
+    "n": 21
+   }
+  },
+  "confusion": [
+   [
+    4,
+    0,
+    0,
+    0,
+    2
+   ],
+   [
+    0,
+    7,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    3,
+    0,
+    2
+   ],
+   [
+    0,
+    0,
+    0,
+    3,
+    2
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    20
+   ]
+  ],
+  "errors": [
+   {
+    "true": "clock",
+    "pred": "other",
+    "macro_port": false
+   },
+   {
+    "true": "data_in",
+    "pred": "other",
+    "macro_port": false
+   },
+   {
+    "true": "data_in",
+    "pred": "other",
+    "macro_port": false
+   },
+   {
+    "true": "data_out",
+    "pred": "other",
+    "macro_port": false
+   },
+   {
+    "true": "data_out",
+    "pred": "other",
+    "macro_port": false
+   },
+   {
+    "true": "address",
+    "pred": "other",
+    "macro_port": false
+   },
+   {
+    "true": "clock",
+    "pred": "other",
+    "macro_port": false
+   },
+   {
+    "true": "other",
+    "pred": "clock",
+    "macro_port": false
+   }
+  ],
+  "macro_ports": {
+   "n": 10,
+   "accuracy": 1.0
+  },
+  "non_macro_ports": {
+   "n": 35,
+   "accuracy": 0.7714285714285715
+  }
+ }
+}

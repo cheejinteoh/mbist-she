@@ -1,0 +1,12 @@
+# Open flow (open_flow/v3_extended_yosys071), Python 3.11. Versions used for the results in the article.
+yowasp-yosys==0.71.0.0.post1285
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.6.1
+xgboost==2.1.4
+lightgbm==4.6.0
+scipy==1.17.1
+matplotlib==3.11.2
+optuna==5.1.0
+# RTL simulation (rtl_sim.py, validate_rtl.py) also needs a C++14 compiler (clang++ or g++) for Yosys CXXRTL.
+# The v2 scripts (open_flow/v2_base_yosys033) used a native Yosys 0.33 and Icarus Verilog 12; see their README.

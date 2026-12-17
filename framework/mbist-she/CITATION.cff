@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "mbist-she"
+version: 1.0.0
+authors:
+  - name: "Anonymous (under double-anonymous review)"
+preferred-citation:
+  type: article
+  title: "Knowing When to Trust the Estimate: Structure-Aware Hybrid Learning with Calibrated Uncertainty for Synthesis-Free MBIST Area and Test-Time Estimation"
+  authors:
+    - name: "Anonymous (under double-anonymous review)"
+  journal: "ACM Transactions on Design Automation of Electronic Systems (under review)"
+  year: 2026

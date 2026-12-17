@@ -1,0 +1,120 @@
+{
+ "macros": [
+  "RM_IHPSG13_1P_1024x16_c2.lib",
+  "RM_IHPSG13_1P_1024x64_c2.lib",
+  "RM_IHPSG13_1P_2048x64_c2.lib",
+  "RM_IHPSG13_1P_256x48_c2.lib",
+  "RM_IHPSG13_1P_256x64_c2.lib",
+  "RM_IHPSG13_1P_4096x8_c3.lib",
+  "RM_IHPSG13_1P_512x64_c2.lib",
+  "RM_IHPSG13_1P_64x64_c2.lib"
+ ],
+ "n_pins": 17,
+ "liberty_roles": {
+  "A_DIN": "data_in",
+  "A_BIST_DIN": "data_in",
+  "A_DOUT": "data_out",
+  "A_WEN": "other",
+  "A_DLY": "other",
+  "A_BM": "other",
+  "A_CLK": "clock",
+  "A_BIST_CLK": "clock",
+  "A_REN": "other",
+  "A_BIST_EN": "other",
+  "A_BIST_REN": "other",
+  "A_BIST_BM": "other",
+  "A_BIST_MEN": "other",
+  "A_BIST_WEN": "other",
+  "A_ADDR": "address",
+  "A_MEN": "other",
+  "A_BIST_ADDR": "address"
+ },
+ "classifier_accuracy": 0.9411764705882353,
+ "rows": [
+  {
+   "pin": "A_ADDR",
+   "liberty": "address",
+   "classifier": "address"
+  },
+  {
+   "pin": "A_BIST_ADDR",
+   "liberty": "address",
+   "classifier": "address"
+  },
+  {
+   "pin": "A_BIST_BM",
+   "liberty": "other",
+   "classifier": "other"
+  },
+  {
+   "pin": "A_BIST_CLK",
+   "liberty": "clock",
+   "classifier": "clock"
+  },
+  {
+   "pin": "A_BIST_DIN",
+   "liberty": "data_in",
+   "classifier": "data_in"
+  },
+  {
+   "pin": "A_BIST_EN",
+   "liberty": "other",
+   "classifier": "other"
+  },
+  {
+   "pin": "A_BIST_MEN",
+   "liberty": "other",
+   "classifier": "other"
+  },
+  {
+   "pin": "A_BIST_REN",
+   "liberty": "other",
+   "classifier": "other"
+  },
+  {
+   "pin": "A_BIST_WEN",
+   "liberty": "other",
+   "classifier": "other"
+  },
+  {
+   "pin": "A_BM",
+   "liberty": "other",
+   "classifier": "other"
+  },
+  {
+   "pin": "A_CLK",
+   "liberty": "clock",
+   "classifier": "clock"
+  },
+  {
+   "pin": "A_DIN",
+   "liberty": "data_in",
+   "classifier": "data_in"
+  },
+  {
+   "pin": "A_DLY",
+   "liberty": "other",
+   "classifier": "data_in"
+  },
+  {
+   "pin": "A_DOUT",
+   "liberty": "data_out",
+   "classifier": "data_out"
+  },
+  {
+   "pin": "A_MEN",
+   "liberty": "other",
+   "classifier": "other"
+  },
+  {
+   "pin": "A_REN",
+   "liberty": "other",
+   "classifier": "other"
+  },
+  {
+   "pin": "A_WEN",
+   "liberty": "other",
+   "classifier": "other"
+  }
+ ]
+}

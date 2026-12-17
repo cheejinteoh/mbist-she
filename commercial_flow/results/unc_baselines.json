@@ -1,0 +1,31 @@
+{
+ "GP": {
+  "acc": 88.66442199775533,
+  "intervals": {
+   "SRAM": {
+    "coverage": 100.0,
+    "median_halfwidth_pct": 21.301314365952063
+   },
+   "RF": {
+    "coverage": 84.0,
+    "median_halfwidth_pct": 21.309251921956935
+   }
+  },
+  "fit_s": 930.975336792,
+  "kernel": "0.811**2 * RBF(length_scale=[33.5, 0.876, 44.5, 0.000928, 400, 278, 1e+05, 736, 0.393, 152, 1e+05, 1e+05]) + WhiteKernel(noise_level=0.00272)"
+ },
+ "QGBR": {
+  "acc": 91.24579124579124,
+  "intervals": {
+   "SRAM": {
+    "coverage": 86.43410852713178,
+    "median_halfwidth_pct": 3.8070807556437143
+   },
+   "RF": {
+    "coverage": 83.73333333333333,
+    "median_halfwidth_pct": 33.370000307275994
+   }
+  },
+  "fit_s": 3.4381156660000443
+ }
+}

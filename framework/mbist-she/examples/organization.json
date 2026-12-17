@@ -1,0 +1,8 @@
+{
+ "name": "soc_memories",
+ "memories": [
+  {"kind": "SRAM", "depth": 256, "width": 32, "count": 12},
+  {"kind": "RF", "depth": 128, "width": 16, "count": 6}
+ ],
+ "repair": {"spare_rows": 1, "spare_cols": 0}
+}

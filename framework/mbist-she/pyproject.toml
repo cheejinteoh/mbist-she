@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mbist-she"
+version = "1.1.0"
+description = "Synthesis-free MBIST area, test-cycle, leakage and timing estimation with calibrated uncertainty and certified architecture planning"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Anonymous authors (for double-anonymous review)"}]
+keywords = ["MBIST", "memory BIST", "design for test", "DFT", "EDA", "conformal prediction", "estimation"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)"]
+dependencies = ["numpy>=1.23", "scipy>=1.9", "scikit-learn>=1.2"]
+
+[project.optional-dependencies]
+yaml = ["pyyaml>=6"]
+test = ["pytest>=7"]
+
+[project.scripts]
+mbist-she = "mbist_she.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mbist_she = ["data/*.csv", "data/*.json"]
